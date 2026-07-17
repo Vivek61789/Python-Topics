@@ -1,0 +1,52 @@
+Python Core
+===================================
+Variables & Data Types
+Operators
+Conditionals
+Loops
+Functions
+Strings
+Lists
+Tuples
+Sets
+Dictionaries
+List Comprehensions
+Dictionary Comprehensions
+File Handling
+Exception Handling
+Modules & Packages
+Classes & Objects
+Inheritance
+Polymorphism
+Encapsulation
+Abstraction
+Dunder/Magic Methods
+Static & Class Methods
+Property Decorators (@property)
+
+=====================================
+PHASE 2 — Python Advanced
+=====================================
+Iterators & Generators
+Decorators
+Closures
+functools
+asyncio & async/await
+Multithreading
+Multiprocessing
+Context Managers
+Metaclasses
+Type Hints & mypy
+Dataclasses
+Regular Expressions
+collections module
+itertools module
+os & sys module
+logging module
+unittest & pytest
+Virtual Environments & pip
+Memory Management & GC
+*args & **kwargs
+Lambda Functions
+Map, Filter, Reduce
+Shallow & Deep Copy
